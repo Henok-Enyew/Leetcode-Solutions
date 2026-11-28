@@ -129,6 +129,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1023-camelcase-matching](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1023-camelcase-matching/) | Medium |
 | [1108-defanging-an-ip-address](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1370-increasing-decreasing-string](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1370-increasing-decreasing-string/) | Easy |
 | [1405-longest-happy-string](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1405-longest-happy-string/) | Medium |
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1418-display-table-of-food-orders-in-a-restaurant/) | Medium |
 | [1419-minimum-number-of-frogs-croaking](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1419-minimum-number-of-frogs-croaking/) | Medium |
@@ -198,6 +199,7 @@
 | [0890-find-and-replace-pattern](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [1090-largest-values-from-labels](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1090-largest-values-from-labels/) | Medium |
+| [1370-increasing-decreasing-string](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1370-increasing-decreasing-string/) | Easy |
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1418-display-table-of-food-orders-in-a-restaurant/) | Medium |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/) | Medium |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
@@ -214,6 +216,7 @@
 | [1090-largest-values-from-labels](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1090-largest-values-from-labels/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
+| [1370-increasing-decreasing-string](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1370-increasing-decreasing-string/) | Easy |
 | [1419-minimum-number-of-frogs-croaking](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/1419-minimum-number-of-frogs-croaking/) | Medium |
 | [3467-transform-array-by-parity](https://github.com/Henok-Enyew/Leetcode-Solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 ## Brainteaser
