@@ -14,7 +14,7 @@ class Solution:
                     k -= len(a) - len(hi)
                     a = hi
                     continue
-                return p  # pivot sits at position k
+                return p  
 
         med = quickselect(nums, len(nums) // 2)
         return sum(abs(x - med) for x in nums)
